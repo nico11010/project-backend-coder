@@ -1,0 +1,13 @@
+[
+  {
+    "id": 2,
+    "title": "Producto prueba",
+    "description": "Descripción test",
+    "code": "ABC123",
+    "price": 100,
+    "status": true,
+    "stock": 10,
+    "category": "test",
+    "thumbnails": []
+  }
+]
